@@ -1,0 +1,62 @@
+:root {
+  --ink:#142c42; --sub:#53697c; --line:#dfe6ec; --blue:#2453d1; --green:#0d7153;
+  font:16px/1.45 "Segoe UI",system-ui,sans-serif; color:var(--ink);
+}
+* {box-sizing:border-box}
+body,h1,h2,p,ol {margin:0}
+body {background:#f4f7fa}
+header, header>div, .intro, .title, footer, .status, .mark, button {display:flex;align-items:center}
+header,.intro,.title,footer {justify-content:space-between;gap:18px}
+header {height:76px;background:white;border-bottom:1px solid var(--line);padding:0 max(4.5%,(100% - 1160px)/2);color:var(--sub)}
+header>div {gap:12px}
+header strong {font-size:20px;letter-spacing:-.55px;color:var(--ink)}
+.mark {background:var(--blue);border-radius:9px;width:36px;height:36px;gap:3px;justify-content:center}
+.mark i {display:block;width:4px;border-radius:2px;height:18px;background:#fff;transform:skew(-14deg)}
+.mark i:first-child {height:11px;opacity:.68}
+.mark i:last-child {height:13px;opacity:.85}
+.pipe {width:1px;height:21px;background:var(--line);margin:0 4px}
+.status {gap:10px;font-size:15px;font-weight:600}
+.status:before {content:"";width:9px;height:9px;border-radius:50%;background:currentColor}
+main {width:min(91%,1160px);margin:auto}
+.intro {margin:34px 0 28px}
+h1 {font-size:36px;letter-spacing:-1.45px;line-height:1.26}
+.intro p {color:var(--sub);margin-top:5px;font-size:17px}
+button {padding:13px 20px;gap:24px;color:white;background:var(--blue);border:0;border-radius:10px;font-family:inherit;font-size:16px;font-weight:600;cursor:pointer}
+button span {font-size:22px;line-height:1}
+button:disabled {background:#e5edff;color:#254894;cursor:default}
+button:enabled:hover {background:#183da8}
+.grid {display:grid;grid-template-columns:1.4fr 1fr;gap:24px}
+.block {position:relative;overflow:hidden;background:white;border-radius:16px;border:1px solid #d8e1eb;min-height:407px;box-shadow:0 3px 7px #19385604}
+.title {padding:18px 24px;border-bottom:1px solid var(--line)}
+h2 {font-size:19px;letter-spacing:-.35px}
+.title>span {font-size:14px;color:var(--sub);font-weight:600}
+#meter {height:3px;background:var(--blue);width:0;transition:width .25s ease}
+.labels,.row {display:grid;grid-template-columns:1.14fr .7fr 1fr;gap:12px;align-items:center;padding:0 24px}
+.labels {font-size:13px;font-weight:600;color:var(--sub);height:45px}
+.labels span:last-child,.row>span:last-child {justify-self:end;text-align:right}
+.row {border-top:1px solid #ebeff4;min-height:77px}
+.row strong,.row small {display:block}
+.row small {color:var(--sub);font-size:14px}
+.row>span,.row strong {font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.row>span:last-child {font-weight:600;font-size:14px;padding:5px 11px;background:#f3f6f8;color:var(--sub);border-radius:8px}
+.row>span.match:last-child,.match {color:var(--green)}
+.row>span.match:last-child {background:#e2f7ed}
+.row>span.diff:last-child,.diff {color:#a23c18}
+.row>span.diff:last-child {background:#fff1e8}
+.empty {display:grid;place-items:center;height:231px;color:var(--sub);border-top:1px solid var(--line);text-align:center}
+.detail {border-top:1px solid var(--line);padding:19px 24px;font-size:15px;font-weight:600;line-height:1.45}
+ol {padding:16px 24px 18px 26px;list-style:none}
+li {position:relative;padding:2px 0 12px 23px;font-size:14px;border-left:2px solid #d5e1fc;color:var(--sub)}
+li:before {content:"";position:absolute;left:-6px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 3px white}
+li:last-child {border-left-color:transparent;padding-bottom:0}
+li.hint:before {background:#879db0}
+li strong {display:block;font:600 15px/1.42 Consolas,monospace;color:var(--ink)}
+footer {color:var(--sub);padding:18px 0 24px;font-size:14px}
+@media(max-width:900px){
+ .grid {grid-template-columns:1fr}.intro {align-items:start;flex-direction:column}
+ header {font-size:0}header>div {gap:5px}header strong,h2 {font-size:17px}
+ h1 {font-size:29px}.status,.title>span {font-size:12px}
+ .labels,.row,.title,.detail {padding-inline:14px;gap:6px}
+ .row>span:last-child {font-size:12px;padding:5px}
+ .mark,.pipe {display:none}footer {flex-wrap:wrap}
+}

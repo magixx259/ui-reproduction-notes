@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KYROX catalogue check</title>
+<link rel="stylesheet" href="/app.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header>
+<div><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><strong>Catalogue check</strong><span class="pipe"></span>KYROX · MCP client</div>
+<span class="status" id="connection">Ready to connect</span>
+</header>
+<main>
+<section class="intro">
+<div><h1>Do the records agree?</h1>
+<p>Compare each listing with a fresh lookup by lowercase ticker.</p></div>
+<button id="go" type="button">Check catalogue <span aria-hidden="true">→</span></button>
+</section>
+<div class="grid">
+<section class="block">
+<div class="title"><h2>Mock stock catalogue</h2><span id="count">No results yet</span></div>
+<div id="meter"></div>
+<div class="labels"><span>Ticker / name</span><span>Reference</span><span>Detail check</span></div>
+<div id="items"><div class="empty">Run the check to load local fixtures.</div></div>
+<div class="detail" id="detail" role="status">Checks ticker, name and mock reference value.</div>
+</section>
+<section class="block log">
+<div class="title"><h2>Tool activity</h2><span>stdio</span></div>
+<ol id="steps" aria-live="polite"><li class="hint">Waiting for the client to start.</li></ol>
+</section>
+</div>
+<footer><span>Read-only workflow · Test data only · No market feed</span><span>Built with OpenAI Codex (AI)</span></footer>
+</main>
+</body>
+</html>

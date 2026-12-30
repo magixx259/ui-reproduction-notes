@@ -1,0 +1,76 @@
+[
+  {
+    "event": "start"
+  },
+  {
+    "event": "ready",
+    "version": "0.1.0"
+  },
+  {
+    "event": "tools",
+    "total": 7,
+    "selected": [
+      "list_stocks",
+      "get_stock_info"
+    ]
+  },
+  {
+    "event": "invoke",
+    "method": "list_stocks"
+  },
+  {
+    "event": "rows",
+    "items": [
+      {
+        "ticker": "tAAPL",
+        "name": "Test Apple",
+        "reference_value": 230.0
+      },
+      {
+        "ticker": "tTSLA",
+        "name": "Test Tesla",
+        "reference_value": 250.0
+      },
+      {
+        "ticker": "tNVDA",
+        "name": "Test Nvidia",
+        "reference_value": 140.0
+      }
+    ]
+  },
+  {
+    "event": "invoke",
+    "method": "get_stock_info",
+    "query": "taapl"
+  },
+  {
+    "event": "result",
+    "ticker": "tAAPL",
+    "different": []
+  },
+  {
+    "event": "invoke",
+    "method": "get_stock_info",
+    "query": "ttsla"
+  },
+  {
+    "event": "result",
+    "ticker": "tTSLA",
+    "different": []
+  },
+  {
+    "event": "invoke",
+    "method": "get_stock_info",
+    "query": "tnvda"
+  },
+  {
+    "event": "result",
+    "ticker": "tNVDA",
+    "different": []
+  },
+  {
+    "event": "end",
+    "total": 3,
+    "different": 0
+  }
+]
